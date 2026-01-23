@@ -2,7 +2,7 @@
 
   
   
-  <h1 style="display: inline-block; margin-bottom: 0;">DELTA-1457</h1>
+  <h1 style="display: inline-block; margin-bottom: 0;">HI, I'm ittiwat phoosanaphong</h1>
   
   <h3 style="color: #D32F2F; margin-top: 5px;">Electrical & Electronics Engineering Student</h3>
   <p><b>Kasetsart University, Sriracha Campus (KU SRC)</b></p>

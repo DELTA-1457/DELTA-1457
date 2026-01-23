@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://media.giphy.com/media/cLcxtL1z8t8oo/giphy.gif" width="35" />
+  
   
   <h1 style="display: inline-block; margin-bottom: 0;">DELTA-1457</h1>
   

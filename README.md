@@ -2,7 +2,7 @@
 
   
   
-  <h1 style="display: inline-block; margin-bottom: 0;">HI, I'm ittiwat phoosanaphong</h1>
+  <h1 style="display: inline-block; margin-bottom: 0;">HI, I'm Ittiwat Phoosanaphong</h1>
   
   <h3 style="color: #D32F2F; margin-top: 5px;">Electrical & Electronics Engineering Student</h3>
   <p><b>Kasetsart University, Sriracha Campus (KU SRC)</b></p>
@@ -13,7 +13,7 @@
   </p>
 
   <p>
-    <a href="่jobgkl1457@gmail.com">
+    <a href="่ittiwatphoosanaphong2gmai.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-000000?style=for-the-badge&logo=gmail&logoColor=D32F2F" alt="Email" />
     </a>
     <a href="https://github.com/DELTA-1457">

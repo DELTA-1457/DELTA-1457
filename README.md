@@ -82,7 +82,7 @@ I enjoy combining electrical engineering fundamentals with software technologies
 
 ## FEATURED PROJECTS
 
-### 🧠 01. Context-Aware Document QA AI Chatbot
+### 🧠 01. AI Chatbot
 
 **AI-Powered Document Question Answering System**
 

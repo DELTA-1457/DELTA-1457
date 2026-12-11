@@ -157,12 +157,13 @@ Gaining hands-on experience and developing practical engineering skills in an in
 
 ## GITHUB ANALYTICS
 
+
+<h3 align="center">📊 GITHUB ANALYTICS</h3>
+
 <div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=DELTA-1457&show_icons=true&hide_border=true&bg_color=0d1117&title_color=D32F2F&text_color=c9d1d9&icon_color=D32F2F" height="170" alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=DELTA-1457&show_icons=true&hide_border=true&bg_color=0d1117&title_color=D32F2F&text_color=c9d1d9&icon_color=D32F2F" height="170" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DELTA-1457&layout=compact&hide_border=true&bg_color=0d1117&title_color=D32F2F&text_color=c9d1d9" height="170" alt="Most Used Languages" />
-
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DELTA-1457&layout=compact&hide_border=true&bg_color=0d1117&title_color=D32F2F&text_color=c9d1d9" height="170" alt="Most Used Languages" />
 </div>
 
 ---
